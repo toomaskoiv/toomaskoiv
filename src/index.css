@@ -8,83 +8,83 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* Brand palette: Navy #012169, Yellow #FFD100, Light grays #EEF1F6 / #DCE1EC / #CBD0DF */
+    /* Elamus Kinnisvara inspired palette: Deep plum #1E0C36, Royal purple #633DAE, Warm gold #D4A649 */
     --background: 0 0% 100%;
-    --foreground: 222 98% 14%;
+    --foreground: 266 64% 13%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222 98% 14%;
+    --card-foreground: 266 64% 13%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222 98% 14%;
+    --popover-foreground: 266 64% 13%;
 
-    --primary: 222 98% 21%;
+    --primary: 260 48% 46%;
     --primary-foreground: 0 0% 100%;
 
-    /* Secondary is the dark navy — used as heading text color AND dark section bg */
-    --secondary: 222 98% 14%;
+    /* Secondary is deep dark plum — used as heading text color AND dark section bg */
+    --secondary: 266 64% 13%;
     --secondary-foreground: 0 0% 100%;
 
-    --muted: 218 27% 95%;
-    --muted-foreground: 222 25% 38%;
+    --muted: 262 24% 95%;
+    --muted-foreground: 264 18% 38%;
 
-    --accent: 49 100% 50%;
-    --accent-foreground: 222 98% 14%;
+    --accent: 40 62% 56%;
+    --accent-foreground: 266 64% 13%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 220 22% 86%;
-    --input: 220 22% 86%;
-    --ring: 49 100% 50%;
+    --border: 262 20% 88%;
+    --input: 262 20% 88%;
+    --ring: 40 62% 56%;
 
     --radius: 0.5rem;
 
-    --warm: 218 27% 97%;
-    --warm-foreground: 222 98% 14%;
+    --warm: 264 30% 97%;
+    --warm-foreground: 266 64% 13%;
 
-    --gold: 49 100% 50%;
-    --gold-light: 49 100% 70%;
-    --navy: 222 98% 14%;
-    --navy-light: 222 60% 30%;
+    --gold: 40 62% 56%;
+    --gold-light: 42 70% 72%;
+    --navy: 266 64% 13%;
+    --navy-light: 260 48% 46%;
   }
 
   .dark {
-    --background: 222 98% 10%;
-    --foreground: 218 27% 95%;
+    --background: 266 64% 9%;
+    --foreground: 264 30% 95%;
 
-    --card: 222 80% 14%;
-    --card-foreground: 218 27% 95%;
+    --card: 266 54% 13%;
+    --card-foreground: 264 30% 95%;
 
-    --popover: 222 80% 14%;
-    --popover-foreground: 218 27% 95%;
+    --popover: 266 54% 13%;
+    --popover-foreground: 264 30% 95%;
 
-    --primary: 49 100% 50%;
-    --primary-foreground: 222 98% 12%;
+    --primary: 40 62% 56%;
+    --primary-foreground: 266 64% 11%;
 
-    --secondary: 222 60% 20%;
-    --secondary-foreground: 218 27% 95%;
+    --secondary: 264 46% 20%;
+    --secondary-foreground: 264 30% 95%;
 
-    --muted: 222 50% 18%;
-    --muted-foreground: 218 20% 75%;
+    --muted: 264 40% 17%;
+    --muted-foreground: 264 20% 76%;
 
-    --accent: 49 100% 50%;
-    --accent-foreground: 222 98% 12%;
+    --accent: 40 62% 56%;
+    --accent-foreground: 266 64% 11%;
 
     --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 218 27% 95%;
+    --destructive-foreground: 264 30% 95%;
 
-    --border: 222 50% 22%;
-    --input: 222 50% 22%;
-    --ring: 49 100% 50%;
+    --border: 264 36% 22%;
+    --input: 264 36% 22%;
+    --ring: 40 62% 56%;
 
-    --warm: 222 70% 14%;
-    --warm-foreground: 218 27% 95%;
+    --warm: 266 50% 13%;
+    --warm-foreground: 264 30% 95%;
 
-    --gold: 49 100% 50%;
-    --gold-light: 49 100% 70%;
-    --navy: 218 27% 95%;
-    --navy-light: 218 30% 80%;
+    --gold: 40 62% 56%;
+    --gold-light: 42 70% 72%;
+    --navy: 264 30% 95%;
+    --navy-light: 260 55% 75%;
   }
 }
 

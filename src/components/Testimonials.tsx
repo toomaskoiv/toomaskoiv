@@ -111,7 +111,7 @@ const Testimonials = () => {
     <section id="tagasiside" className="section-padding bg-secondary">
       <div className="max-w-7xl mx-auto">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-primary font-semibold uppercase tracking-wider text-sm">
+          <span className="text-accent font-semibold uppercase tracking-wider text-sm">
             Tagasiside
           </span>
           <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-secondary-foreground mt-2 mb-6">
@@ -141,7 +141,7 @@ const Testimonials = () => {
                     {[...Array(testimonial.rating)].map((_, i) => (
                       <Star
                         key={i}
-                        className="w-5 h-5 fill-primary text-primary"
+                        className="w-5 h-5 fill-accent text-accent"
                       />
                     ))}
                   </div>

@@ -6,7 +6,7 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex items-center gap-2">
-            <div className="w-10 h-10 rounded-full bg-primary flex-shrink-0" />
+            <div className="w-10 h-10 rounded-full bg-accent flex-shrink-0" />
             <span className="font-display text-xl font-semibold text-secondary-foreground uppercase tracking-wide">TK | TOOMAS KÕIV</span>
           </div>
 
@@ -19,7 +19,7 @@ const Footer = () => {
 
           <div className="flex items-center gap-1 text-secondary-foreground/70">
             <span>Loodud</span>
-            <Heart className="w-4 h-4 text-primary fill-primary" />
+            <Heart className="w-4 h-4 text-accent fill-accent" />
             <span>Elamus Kinnisvara partner</span>
           </div>
         </div>
